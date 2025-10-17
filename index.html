@@ -1,0 +1,178 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Co. — Innovative Solutions</title>
+  <meta name="description" content="Acme Co. provides modern digital solutions for growing businesses." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Acme Co homepage">
+        <strong>Acme</strong><span class="brand-sub">Co</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+        <ul id="primary-navigation" class="nav-list">
+          <li><a href="#features">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact" class="btn btn-ghost">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Design. Build. Grow.</h1>
+          <p>We help businesses ship reliable web and mobile products — fast. Focused UX, clean engineering, measurable results.</p>
+          <p class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get a quote</a>
+            <a href="#features" class="btn btn-outline">Our services</a>
+          </p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mockup">
+            <svg width="100%" height="100%" viewBox="0 0 600 400" role="img" aria-hidden="true">
+              <rect width="600" height="400" rx="14" fill="#f3f6fb" />
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" fill="#b9c6db">Illustration</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">What we do</h2>
+        <p class="section-intro">A simple stack and practical process to take product ideas to market.</p>
+        <div class="features-grid">
+          <article class="feature">
+            <h3>Product Strategy</h3>
+            <p>We prioritise outcomes: discovery, roadmaps and measurable KPIs aligned to your business goals.</p>
+          </article>
+          <article class="feature">
+            <h3>Design & UX</h3>
+            <p>User-centred interfaces that are delightful and accessible across devices.</p>
+          </article>
+          <article class="feature">
+            <h3>Engineering</h3>
+            <p>Robust architecture, automated tests, continuous delivery — built for scale.</p>
+          </article>
+          <article class="feature">
+            <h3>Support & Growth</h3>
+            <p>Ongoing optimisation and analytics to grow retention and revenue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container split">
+        <div>
+          <h2>About Acme Co.</h2>
+          <p>Founded by engineers and designers, we combine tech discipline with product thinking to deliver real value to customers.</p>
+          <ul class="stats">
+            <li><strong>120+</strong><span>Projects</span></li>
+            <li><strong>45</strong><span>Clients</span></li>
+            <li><strong>8</strong><span>Years</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Approach</h3>
+          <ol>
+            <li>Understand users & business</li>
+            <li>Prototype and test quickly</li>
+            <li>Ship iteratively and measure</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section">
+      <div class="container">
+        <h2 class="section-title">Meet the team</h2>
+        <div class="team-grid">
+          <figure class="team-member">
+            <img src="https://via.placeholder.com/160" alt="Jane Doe, CEO" loading="lazy">
+            <figcaption>
+              <strong>Jane Doe</strong>
+              <span>CEO</span>
+            </figcaption>
+          </figure>
+          <figure class="team-member">
+            <img src="https://via.placeholder.com/160" alt="John Smith, CTO" loading="lazy">
+            <figcaption>
+              <strong>John Smith</strong>
+              <span>CTO</span>
+            </figcaption>
+          </figure>
+          <figure class="team-member">
+            <img src="https://via.placeholder.com/160" alt="Sarah Lee, Head of Design" loading="lazy">
+            <figcaption>
+              <strong>Sarah Lee</strong>
+              <span>Head of Design</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Get in touch</h2>
+        <p>Tell us about your project and we'll get back within 48 hours.</p>
+        <form class="contact-form" action="#" method="post" onsubmit="return false;">
+          <div class="form-grid">
+            <label class="form-field">
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label class="form-field">
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label class="form-field full">
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <small class="muted">Or email us at <a href="mailto:hello@acme.co">hello@acme.co</a></small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Acme Co. — Built with care.</p>
+      <ul class="social">
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.nav-toggle');
+    const navList = document.querySelector('#primary-navigation');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      navList.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
